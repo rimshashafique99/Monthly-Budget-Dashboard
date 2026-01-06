@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Budget Dashboard</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Heading -->
+    <header>
+        <h1>Monthly Budget Dashboard for <span id="subtitle">January</span></h1>
+    </header>
+
+    <!-- Total Income Section -->
+    <section class="income-section">
+        <form id="incomeForm">
+            <label for="income">Enter your Total Income:</label>
+            <input type="number" id="income" value="0" min="0" />
+            <button type="submit">Set Income</button>
+        </form>
+        <h3>Total Income: <span id="totalIncome">0</span></h3>
+    </section>
+
+    <!-- Budget Allocation Section -->
+    <section class="budget-allocation">
+        <h2>Budget Allocation 50/30/20</h2>
+        <p>Needs → 50% of income | Wants → 30% of income | Savings → 20% of income</p>
+        <div class="cards-container">
+
+            <!-- Needs Card -->
+            <div class="card" id="needsCard">
+                <h3>Needs</h3>
+                <ul id="needsExpenses">
+                    <li>
+                        <input type="text" class="needsLabel" placeholder="Expense name" />
+                        <input type="number" class="needsInput" value="0" min="0" />
+                    </li>
+                </ul>
+                <button type="button" class="addExpenseBtn" data-target="needsExpenses">+ Add Expense</button>
+                <p>Total: <span id="needsTotal">0</span> / Limit: <span id="needsLimitValue">0</span></p>
+                <p class="status" id="needsStatus"></p>
+            </div>
+
+            <!-- Wants Card -->
+            <div class="card" id="wantsCard">
+                <h3>Wants</h3>
+                <ul id="wantsExpenses">
+                    <li>
+                        <input type="text" class="wantsLabel" placeholder="Expense name" />
+                        <input type="number" class="wantsInput" value="0" min="0" />
+                    </li>
+                </ul>
+                <button type="button" class="addExpenseBtn" data-target="wantsExpenses">+ Add Expense</button>
+                <p>Total: <span id="wantsTotal">0</span> / Limit: <span id="wantsLimitValue">0</span></p>
+                <p class="status" id="wantsStatus"></p>
+            </div>
+
+            <!-- Savings Card -->
+            <div class="card" id="savingsCard">
+                <h3>Savings</h3>
+                <ul id="savingsExpenses">
+                    <li>
+                        <input type="text" class="savingsLabel" placeholder="Expense name" />
+                        <input type="number" class="savingsInput" value="0" min="0" />
+                    </li>
+                </ul>
+                <button type="button" class="addExpenseBtn" data-target="savingsExpenses">+ Add Expense</button>
+                <p>Total: <span id="savingsTotal">0</span> / Limit: <span id="savingsLimitValue">0</span></p>
+                <p class="status" id="savingsStatus"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Total Spent Section -->
+    <section class="total-spent">
+        <h2>Total Spent: <span id="totalSpentValue">0</span></h2>
+        <p id="totalStatus"></p>
+    </section>
+
+    <!-- JS Script -->
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+/* ------------------------------ */
+/* Global Styles */
+/* ------------------------------ */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* ------------------------------ */
+/* Header / Heading */
+/* ------------------------------ */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #1f2937; /* dark gray */
+}
+
+/* ------------------------------ */
+/* Total Income Section */
+/* ------------------------------ */
+.income-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.income-section form {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.income-section input[type="number"] {
+    padding: 8px 10px;
+    width: 150px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-left: 10px;
+}
+
+.income-section button {
+    padding: 8px 15px;
+    margin-left: 10px;
+    border: none;
+    background-color: #4f46e5; /* indigo */
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.income-section button:hover {
+    background-color: #4338ca;
+}
+
+/* ------------------------------ */
+/* Budget Allocation Section */
+/* ------------------------------ */
+.budget-allocation h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.budget-allocation p {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* ------------------------------ */
+/* Cards Container */
+.cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
+/* ------------------------------ */
+/* Card Styles */
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    flex: 1 1 250px; /* allow shrinking and growing */
+    max-width: 300px;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box; /* important to keep padding inside */
+    word-wrap: break-word; /* prevents content overflow */
+}
+
+/* Expense Rows */
+.card ul {
+    list-style: none;
+    margin-bottom: 15px;
+    padding: 0;
+}
+
+.card li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    gap: 10px;
+    flex-wrap: wrap; /* important for mobile */
+}
+
+.card li input[type="text"] {
+    flex: 1 1 60%; /* allow shrinking */
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-width: 100px; /* prevents it from disappearing */
+    box-sizing: border-box;
+}
+
+.card li input[type="number"] {
+    flex: 1 1 35%;
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-width: 70px;
+    box-sizing: border-box;
+}
+
+/* Add Expense Button */
+.card button.addExpenseBtn {
+    background-color: #10b981; /* emerald */
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.card button.addExpenseBtn:hover {
+    background-color: #059669;
+}
+
+/* Total and Limit */
+.card p {
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.card .status {
+    font-weight: bold;
+}
+
+/* Red/Green Status Example */
+.status.exceeded {
+    color: #ef4444; /* red */
+}
+
+.status.within {
+    color: #10b981; /* green */
+}
+
+/* ------------------------------ */
+/* Total Spent Section */
+/* ------------------------------ */
+.total-spent {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.total-spent h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 500px) {
+    .card li {
+        flex-direction: column;
+    }
+
+    .card li input[type="text"],
+    .card li input[type="number"] {
+        width: 100%;
+        margin: 0;
+    }
+}

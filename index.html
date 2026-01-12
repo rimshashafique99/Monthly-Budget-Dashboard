@@ -7,7 +7,6 @@
     <link href="style.css" rel="stylesheet">
 </head>
 <body>
-
     <!-- Heading -->
     <header>
         <h1>Monthly Budget Dashboard for <span id="subtitle">January</span></h1>
@@ -34,11 +33,15 @@
                 <h3>Needs</h3>
                 <ul id="needsExpenses">
                     <li>
-                        <input type="text" class="needsLabel" placeholder="Expense name" />
-                        <input type="number" class="needsInput" value="0" min="0" />
+                        <input type="text" class="expense-name" placeholder="Expense name" />
+                        <input type="number" class="expense-amount" value="0" min="0" />
                     </li>
                 </ul>
                 <button type="button" class="addExpenseBtn" data-target="needsExpenses">+ Add Expense</button>
+                <ul id = needsList>
+                    <li></li>
+                     <li></li>
+                </ul>
                 <p>Total: <span id="needsTotal">0</span> / Limit: <span id="needsLimitValue">0</span></p>
                 <p class="status" id="needsStatus"></p>
             </div>
@@ -48,11 +51,15 @@
                 <h3>Wants</h3>
                 <ul id="wantsExpenses">
                     <li>
-                        <input type="text" class="wantsLabel" placeholder="Expense name" />
-                        <input type="number" class="wantsInput" value="0" min="0" />
+                        <input type="text" class="expense-name" placeholder="Expense name" />
+                        <input type="number" class="expense-amount" value="0" min="0" />
                     </li>
                 </ul>
                 <button type="button" class="addExpenseBtn" data-target="wantsExpenses">+ Add Expense</button>
+                <ul id = wantsList>
+                    <li></li>
+                     <li></li>
+                </ul>
                 <p>Total: <span id="wantsTotal">0</span> / Limit: <span id="wantsLimitValue">0</span></p>
                 <p class="status" id="wantsStatus"></p>
             </div>
@@ -62,11 +69,15 @@
                 <h3>Savings</h3>
                 <ul id="savingsExpenses">
                     <li>
-                        <input type="text" class="savingsLabel" placeholder="Expense name" />
-                        <input type="number" class="savingsInput" value="0" min="0" />
+                        <input type="text" class="expense-name" placeholder="Expense name" />
+                        <input type="number" class="expense-amount" value="0" min="0" />
                     </li>
                 </ul>
                 <button type="button" class="addExpenseBtn" data-target="savingsExpenses">+ Add Expense</button>
+                <ul id = savingsList>
+                    <li></li>
+                     <li></li>
+                </ul>
                 <p>Total: <span id="savingsTotal">0</span> / Limit: <span id="savingsLimitValue">0</span></p>
                 <p class="status" id="savingsStatus"></p>
             </div>
